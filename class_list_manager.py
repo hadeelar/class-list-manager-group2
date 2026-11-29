@@ -16,7 +16,10 @@ def remove_duplicates(names):
 def sort_names(names):
     return sorted(names)
 # ===== Each student adds her function ABOVE this line =====
-
+# Written by: Khulud Aluthayh (task 1)
+def count_names(names):
+    return len(names)
+    
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
@@ -24,4 +27,5 @@ def main():
     # print("Number of names:", count_names(names))
     print("Names without duplicates:", remove_duplicates(names))
     print("Names in alphabetical order:", sort_names(names))
+    print("Number of names:", count_names(names))
 main()
