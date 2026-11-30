@@ -31,3 +31,19 @@ def main():
     print("Names in alphabetical order:", sort_names(names))
     print("Number of names:", count_names(names))
 main()
+#written by fahdah alqahtani
+def count_vowels(name):
+  count = 0
+  vowels = "aeiouAEIOU"
+
+  for char in name:
+    if char in vowels:
+      count += 1
+
+  return count
+
+
+def main():
+  sample_name = "Fahdah"
+  vowels_count = count_vowels(sample_name)
+  print(f"Number of vowels in {sample_name}: {vowels_count}")
