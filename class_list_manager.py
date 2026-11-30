@@ -19,19 +19,7 @@ def sort_names(names):
 # Written by: Khulud Aluthayh (task 1)
 def count_names(names):
     return len(names)
-# ===== Each student adds her function ABOVE this line =====
-
-    
-def main():
-    print("Welcome to the Class List Manager!")
-    print("Class list:", names)
-    # Each student calls her function here, for example:
-    # print("Number of names:", count_names(names))
-    print("Names without duplicates:", remove_duplicates(names))
-    print("Names in alphabetical order:", sort_names(names))
-    print("Number of names:", count_names(names))
-main()
-#written by fahdah alqahtani
+# Task 7: count vowels in a name - Fahdah Alqahtani
 def count_vowels(name):
   count = 0
   vowels = "aeiouAEIOU"
@@ -43,7 +31,19 @@ def count_vowels(name):
   return count
 
 
+# ===== Each student adds her function ABOVE this line =====
+
+
+
+    
 def main():
-  sample_name = "Fahdah"
-  vowels_count = count_vowels(sample_name)
-  print(f"Number of vowels in {sample_name}: {vowels_count}")
+    print("Welcome to the Class List Manager!")
+    print("Class list:", names)
+    # Each student calls her function here, for example:
+    # print("Number of names:", count_names(names))
+    print("Names without duplicates:", remove_duplicates(names))
+    print("Names in alphabetical order:", sort_names(names))
+    print("Number of names:", count_names(names))
+    print("Vowels in first name:", count_vowels(names[0]))
+
+main()
