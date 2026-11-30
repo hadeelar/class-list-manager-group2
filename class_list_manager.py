@@ -23,7 +23,7 @@ def count_names(names):
 def count_vowels(name):
   count = 0
   vowels = "aeiouAEIOU"
-
+    
   for char in name:
     if char in vowels:
       count += 1
