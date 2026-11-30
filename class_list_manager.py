@@ -15,10 +15,12 @@ def remove_duplicates(names):
 # Written by: Noura Alobaid (task 3)
 def sort_names(names):
     return sorted(names)
-# ===== Each student adds her function ABOVE this line =====
+
 # Written by: Khulud Aluthayh (task 1)
 def count_names(names):
     return len(names)
+# ===== Each student adds her function ABOVE this line =====
+
     
 def main():
     print("Welcome to the Class List Manager!")
